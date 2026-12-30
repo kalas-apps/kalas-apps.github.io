@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ta" data-l="ta"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en" data-l="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kalas Apps</title>
 <meta name="description" content="Kalas Apps: simple apps for everyday work, on your phone and computer.">
 <meta name="theme-color" content="#0c0d10"><meta property="og:title" content="Kalas Apps"><meta property="og:description" content="Simple apps for everyday work, on your phone and computer.">
@@ -22,12 +22,12 @@ html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100
 #bar{position:fixed;inset:0 0 auto;z-index:9;background:#0c0d10;color:#fff}#bar :focus-visible{outline-color:#7ea0ff}
 nav{display:flex;align-items:center;gap:8px 24px;padding-block:10px}nav a{text-decoration:none;min-height:44px;display:flex;align-items:center}nav .lo{gap:5px;margin-right:auto;font-size:25px;font-weight:700;font-stretch:112%}/* the K in the icon and "alas" share one baseline; --k is the icon size */
 nav .lo{--k:44px;display:block;position:relative;height:var(--k);min-height:0!important;padding-left:calc(var(--k)*1.09);font-size:calc(var(--k)*.82)!important;line-height:1;font-stretch:104%!important;letter-spacing:-.01em}nav .lo img{position:absolute;left:0;top:0;width:var(--k);height:var(--k)}nav .lo span{display:block;height:calc(var(--k)*.846);line-height:0}nav .lo span::after{content:"";display:inline-block;height:calc(var(--k)*.846)}
-#lang{min-height:44px;padding:0 18px;border:0;border-radius:22px;background:#ffffff26;font-weight:500}#lang:hover{background:#ffffff40}
+#lang{display:flex;align-items:center;gap:9px;min-height:44px;padding:0 4px;border:0;background:none;font-size:16px;line-height:1}#lang b{font-weight:500;color:#9a9fab;transition:color .2s}#lang i{width:1px;height:16px;background:#ffffff40}#lang:hover b{color:#fff}[data-l=en] #lang b:first-child,[data-l=ta] #lang b:last-child{color:#fff;font-weight:700}
 #menu{position:relative;display:flex;gap:4px}#menu a{padding:0 20px;border-radius:22px;font-weight:500}#menu a:hover{background:#ffffff26}#menu a[aria-current]{color:#0c0d10}#menu a{position:relative;transition:color .3s}#menu::before{content:"";position:absolute;left:0;top:var(--t,0);height:var(--h,44px);width:var(--w,0);transform:translateX(var(--l,0));border-radius:26px;background:#fff;transition:transform .45s cubic-bezier(.2,.8,.2,1),width .45s cubic-bezier(.2,.8,.2,1)}
 @media(max-width:700px) and (orientation:portrait){#menu{position:fixed;inset:auto 14px max(12px,env(safe-area-inset-bottom));background:#fff;border-radius:32px;padding:6px;box-shadow:0 12px 34px #1c234040,0 0 0 1px var(--line)}#menu a{flex:1;justify-content:center;padding:0 4px;min-height:48px;border-radius:26px}body{padding-bottom:84px}}
 @media(max-width:700px) and (orientation:portrait){#menu{color:#0c0d10}#menu a:hover{background:#0c0d1012}#menu a[aria-current]{color:#fff}#menu::before{background:#0c0d10}}
 </style>
-<div id="bar"><div class="in"><nav><a class="lo" href="#home" aria-label="Kalas"><img src="icons/kalas.webp" alt="" width="512" height="512"><span aria-hidden="true">alas</span></a><div id="menu"><a href="#home"><span lang="ta">முகப்பு</span><span lang="en">Home</span></a><a href="#apps"><span lang="ta">ஆப்கள்</span><span lang="en">Apps</span></a><a href="#contact"><span lang="ta">தொடர்பு</span><span lang="en">Contact</span></a></div><button id="lang" type="button"><span lang="ta">English</span><span lang="en">தமிழ்</span></button></nav></div></div>
+<div id="bar"><div class="in"><nav><a class="lo" href="#home" aria-label="Kalas"><img src="icons/kalas.webp" alt="" width="512" height="512"><span aria-hidden="true">alas</span></a><div id="menu"><a href="#home"><span lang="ta">முகப்பு</span><span lang="en">Home</span></a><a href="#apps"><span lang="ta">ஆப்கள்</span><span lang="en">Apps</span></a><a href="#contact"><span lang="ta">தொடர்பு</span><span lang="en">Contact</span></a></div><button id="lang" type="button" aria-label="English / தமிழ்"><b>EN</b><i></i><b>த</b></button></nav></div></div>
 
 <style>
 #hero{position:relative;margin-top:64px;height:calc(100svh - 64px);min-height:min(600px,max(340px,56vw));overflow:hidden;background:radial-gradient(60% 80% at 74% 45%,#fff,#e8ebf1)}#gl{position:absolute;inset:0;width:100%;height:100%;display:block}#hero.pt{cursor:pointer}
@@ -36,7 +36,7 @@ nav .lo{--k:44px;display:block;position:relative;height:var(--k);min-height:0!im
 @media(max-width:700px) and (orientation:portrait){#hero{height:calc(100svh - 148px)}}
 @media(max-aspect-ratio:21/20){#hero{min-height:540px}.say{align-items:flex-end;padding-bottom:clamp(26px,5vh,90px)}.say h1{font-size:clamp(34px,8.4vw,110px)}.say p{font-size:clamp(17px,2.3vw,28px);margin:12px 0 20px}}
 @media(min-aspect-ratio:21/20) and (max-height:560px){.say h1{font-size:clamp(24px,min(4.6vw,9.2vh),60px)}.say p{font-size:16px;line-height:1.4;margin:10px 0 14px;max-width:24em}.say .btn{min-height:44px}#hero{min-height:296px}.say p{max-width:min(24em,45vw)!important}#contact #ct{min-height:calc(100svh - 64px);padding-block:26px}#contact #ct p{margin-top:10px;font-size:16px}#contact #ct .m{margin-top:16px}#contact #ct h1{font-size:min(6.4vw,13vh)}}
-@media(max-width:700px) and (orientation:landscape){nav{gap:8px}#menu{gap:0}#menu a{padding:0 11px}#lang{padding:0 12px}nav .lo{--k:40px}}
+@media(max-width:700px) and (orientation:landscape){nav{gap:8px}#menu{gap:0}#menu a{padding:0 11px}nav .lo{--k:40px}}
 .do{padding-block:clamp(18px,3vw,44px) clamp(50px,7vw,100px)}.do .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}.do a{display:flex;flex-direction:column;justify-content:space-between;gap:60px;min-height:330px;padding:clamp(24px,2.6vw,40px);border-radius:32px;text-decoration:none;transition:transform .3s}.do a:hover{transform:translateY(-6px)}.do a>div:first-child{display:flex;gap:14px}.do .pb{--z:clamp(62px,6vw,84px);transition:transform .3s}.do a:hover .pb:nth-child(odd){transform:rotate(-7deg)}.do a:hover .pb:nth-child(even){transform:rotate(7deg)}.do h2{font-size:clamp(26px,2.6vw,38px)}.do p{margin-top:8px}
 @media(max-width:860px){.do .in{grid-template-columns:minmax(0,1fr)}.do a{min-height:0;gap:30px}}
 /* very large screens and TVs */
@@ -85,7 +85,7 @@ footer{background:#0c0d10;color:#c9ccd4;font-size:15px}footer .in{display:flex;f
 <script>{
 /* Language, pages, app list and typing demo */
 const R=document.documentElement,$=s=>document.querySelector(s),set=l=>{R.dataset.l=R.lang=l;try{localStorage.setItem('kalas-lang',l)}catch(e){}};
-try{if(localStorage.getItem('kalas-lang')==='en')set('en')}catch(e){}
+try{if(localStorage.getItem('kalas-lang')==='ta')set('ta')}catch(e){}
 $('#lang').onclick=()=>set(R.dataset.l==='ta'?'en':'ta');
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),T=(a,b)=>`<span lang="ta">${E(a||b)}</span><span lang="en">${E(b||a)}</span>`;
 const I={pen:'<path d="M4 20l1-5L16 4l4 4L9 19zM13 7l4 4"/>',grid:'<path d="M4 4h16v16H4zM4 9.5h16M4 15h16M10 4v16"/>',key:'<circle cx="8" cy="15.5" r="4.5"/><path d="M11.5 12L20 3.5M16.5 7l3 3"/>',rupee:'<path d="M7 4h11M7 8.5h11M7 4h3.5a4.5 4.5 0 0 1 0 9H7l8 7.5"/>',pin:'<path d="M12 21c-5-5.5-7-8.5-7-11.5a7 7 0 0 1 14 0c0 3-2 6-7 11.5z"/><circle cx="12" cy="9.5" r="2.5"/>',bell:'<path d="M6 17v-6a6 6 0 0 1 12 0v6l2 1H4zM10 21h4"/>',swap:'<path d="M3 8h16l-5-5M21 16H5l5 5"/>'};
@@ -142,7 +142,7 @@ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(28,1,.1,120),root=new
 const es=new THREE.Scene();es.background=new THREE.Color(0x8f96a3);const box=(x,y,z,w,h,i)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({color:new THREE.Color(i,i,i),side:2}));m.position.set(x,y,z);m.lookAt(0,0,0);es.add(m)};box(0,9,3,12,5,2.7);box(-9,3,5,3,9,3.5);box(9,-1,4,2.5,9,2);box(0,-9,2,14,5,.35);
 sc.environment=new THREE.PMREMGenerator(rd).fromScene(es,.02).texture;const sun=new THREE.DirectionalLight(0xffffff,1.2);sun.position.set(-3,7,8);sc.add(sun);
 const st=new THREE.CanvasTexture(blur),dense=Math.min(1,8.5/Math.max(1,n));
-const G=A.map((a,i)=>{const g=new THREE.Group(),col=new THREE.Color(/^#[0-9a-f]{6}$/i.test(a.color)?a.color:'#1f5bff'),P=pic(a),tx=P?skin(a):null,b=new THREE.Mesh(body,new THREE.MeshPhysicalMaterial({color:P?0xffffff:col,map:tx,emissive:P?0xffffff:0,emissiveMap:tx,emissiveIntensity:P?.34:0,roughness:.24,clearcoat:1,clearcoatRoughness:.04,envMapIntensity:1.15})),q=new THREE.Mesh(new THREE.PlaneGeometry(1.25,1.25),new THREE.MeshBasicMaterial({visible:!P,map:P?null:glyph(a),transparent:true,depthWrite:false}));q.position.z=.335;q.renderOrder=3;g.add(b,q);
+const G=A.map((a,i)=>{const g=new THREE.Group(),col=new THREE.Color(/^#[0-9a-f]{6}$/i.test(a.color)?a.color:'#1f5bff'),P=pic(a),tx=P?skin(a):null,b=new THREE.Mesh(body,new THREE.MeshPhysicalMaterial({color:P?0xffffff:col,map:tx,emissive:P?0xffffff:0,emissiveMap:tx,emissiveIntensity:P?.42:0,roughness:P?.5:.24,clearcoat:P?.45:1,clearcoatRoughness:P?.14:.04,envMapIntensity:P?.62:1.15})),q=new THREE.Mesh(new THREE.PlaneGeometry(1.25,1.25),new THREE.MeshBasicMaterial({visible:!P,map:P?null:glyph(a),transparent:true,depthWrite:false}));q.position.z=.335;q.renderOrder=3;g.add(b,q);
  const z=new THREE.Mesh(new THREE.PlaneGeometry(3,3),new THREE.MeshBasicMaterial({map:st,transparent:true,color:col.clone().multiplyScalar(.75),opacity:.42,depthWrite:false}));z.renderOrder=-1;root.add(z,g);
  let p,s;if(!i){p=[0,0,.4];s=1.34}else{const t=(i-1)/Math.max(1,n-1)*Math.PI*2+.62,k=i%2;p=[Math.cos(t)*(2.78+k*.12),Math.sin(t)*(2.72-k*.1),k?-.7:.3];s=(k?.92:1.04)*dense}
  g.userData={i,a,p,s,b,z,h:0,k:0};return g});
