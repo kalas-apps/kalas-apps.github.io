@@ -1,2 +1,5 @@
-# kalas-apps.github.io
-Kalas Apps - Official website for our apps, downloads and support
+# Kalas Apps
+
+Website: https://kalas-apps.github.io
+
+The app list is in `apps.js`, icons are in `icons/` and app files are in `downloads/`.
